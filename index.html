@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechPrep | Technical Interview Preparation</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- HEADER AND NAVIGATION -->
+<header>
+    <div class="logo">TechPrep</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#topics">Topics</a>
+        <a href="#questions">Questions</a>
+        <a href="#coding">Coding</a>
+        <a href="#aptitude">Aptitude</a>
+        <a href="#resume">Resume</a>
+        <a href="#mock">Mock Interview</a>
+        <a href="#resources">Resources</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+
+<!-- HOME SECTION -->
+<section id="home" class="hero">
+    <h1>Prepare Today. Get Hired Tomorrow.</h1>
+    <p>Your complete platform for technical interview preparation.</p>
+    <a href="#roadmap" class="btn">Start Learning</a>
+</section>
+
+
+<!-- ROADMAP SECTION -->
+<section id="roadmap" class="container">
+    <h2>Technical Interview Preparation Roadmap</h2>
+    <p>Follow these steps to build your technical knowledge.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Step 1: Programming Fundamentals</h3>
+            <p>Learn variables, loops, functions, arrays and basic programming concepts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Step 2: Data Structures and Algorithms</h3>
+            <p>Study arrays, strings, linked lists, stacks, queues and sorting algorithms.</p>
+        </div>
+
+        <div class="card">
+            <h3>Step 3: Core Computer Science</h3>
+            <p>Learn DBMS, Operating Systems, Computer Networks and OOPs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Step 4: Problem Solving</h3>
+            <p>Practice coding problems and improve logical thinking.</p>
+        </div>
+
+        <div class="card">
+            <h3>Step 5: Interview Preparation</h3>
+            <p>Practice technical questions and participate in mock interviews.</p>
+        </div>
+
+        <div class="card">
+            <h3>Step 6: Resume and Placement</h3>
+            <p>Prepare your resume and develop communication skills.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- TECHNICAL TOPICS SECTION -->
+<section id="topics" class="container">
+    <h2>Technical Subjects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>C, C++, Java, Python, variables, loops and functions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Data Structures</h3>
+            <p>Arrays, linked lists, stacks, queues and trees.</p>
+        </div>
+
+        <div class="card">
+            <h3>DBMS</h3>
+            <p>SQL, keys, normalization and database concepts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Operating Systems</h3>
+            <p>Processes, threads, memory management and scheduling.</p>
+        </div>
+
+        <div class="card">
+            <h3>Computer Networks</h3>
+            <p>OSI model, TCP/IP, HTTP and networking fundamentals.</p>
+        </div>
+
+        <div class="card">
+            <h3>Object Oriented Programming</h3>
+            <p>Classes, objects, inheritance, polymorphism and encapsulation.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- INTERVIEW QUESTIONS SECTION -->
+<section id="questions" class="container">
+    <h2>Technical Interview Questions</h2>
+
+    <input type="text" id="searchBox"
+    placeholder="Search interview questions..." onkeyup="searchQuestions()">
+
+    <div class="card question">
+        <h3>1. What is a Programming Language?</h3>
+        <button onclick="showAnswer('ans1')">Show Answer</button>
+        <p id="ans1" class="answer">
+            A programming language is used to give instructions to a computer
+            to perform specific tasks.
+        </p>
+    </div>
+
+    <div class="card question">
+        <h3>2. What is an Array?</h3>
+        <button onclick="showAnswer('ans2')">Show Answer</button>
+        <p id="ans2" class="answer">
+            An array is a collection of elements of the same data type stored
+            in contiguous memory locations.
+        </p>
+    </div>
+
+    <div class="card question">
+        <h3>3. What is OOP?</h3>
+        <button onclick="showAnswer('ans3')">Show Answer</button>
+        <p id="ans3" class="answer">
+            Object Oriented Programming is a programming approach based on
+            classes and objects.
+        </p>
+    </div>
+
+    <div class="card question">
+        <h3>4. What is DBMS?</h3>
+        <button onclick="showAnswer('ans4')">Show Answer</button>
+        <p id="ans4" class="answer">
+            DBMS stands for Database Management System. It is software used
+            to store, manage and retrieve data.
+        </p>
+    </div>
+
+    <div class="card question">
+        <h3>5. What is an Operating System?</h3>
+        <button onclick="showAnswer('ans5')">Show Answer</button>
+        <p id="ans5" class="answer">
+            An operating system manages computer hardware and software
+            resources and provides services to programs.
+        </p>
+    </div>
+</section>
+
+
+<!-- CODING PRACTICE SECTION -->
+<section id="coding" class="container">
+    <h2>Coding Practice</h2>
+    <p>Practice programming questions according to your skill level.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Beginner Level</h3>
+            <ul>
+                <li>Print Hello World</li>
+                <li>Find the sum of two numbers</li>
+                <li>Check even or odd</li>
+                <li>Find the largest of three numbers</li>
+                <li>Reverse a number</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Intermediate Level</h3>
+            <ul>
+                <li>Reverse an array</li>
+                <li>Check palindrome string</li>
+                <li>Find factorial of a number</li>
+                <li>Binary search</li>
+                <li>Sort an array</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Advanced Level</h3>
+            <ul>
+                <li>Linked list operations</li>
+                <li>Stack and queue implementation</li>
+                <li>Tree traversal</li>
+                <li>Graph traversal</li>
+                <li>Dynamic programming problems</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- APTITUDE SECTION -->
+<section id="aptitude" class="container">
+    <h2>Aptitude Preparation</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Quantitative Aptitude</h3>
+            <p>Percentage, profit and loss, ratio, average, time and work.</p>
+        </div>
+
+        <div class="card">
+            <h3>Logical Reasoning</h3>
+            <p>Series, coding-decoding, puzzles and blood relations.</p>
+        </div>
+
+        <div class="card">
+            <h3>Verbal Ability</h3>
+            <p>Grammar, vocabulary, sentence correction and comprehension.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- RESUME SECTION -->
+<section id="resume" class="container">
+    <h2>Resume Building Guide</h2>
+
+    <div class="card">
+        <h3>1. Personal Information</h3>
+        <p>Add your name, email address, phone number and LinkedIn profile.</p>
+    </div>
+
+    <div class="card">
+        <h3>2. Career Objective</h3>
+        <p>Write a short statement describing your career goals.</p>
+    </div>
+
+    <div class="card">
+        <h3>3. Education</h3>
+        <p>Mention your degree, college, academic year and qualifications.</p>
+    </div>
+
+    <div class="card">
+        <h3>4. Technical Skills</h3>
+        <p>Include programming languages, tools and technologies you know.</p>
+    </div>
+
+    <div class="card">
+        <h3>5. Projects and Certifications</h3>
+        <p>Showcase your projects, achievements and relevant certifications.</p>
+    </div>
+</section>
+
+
+<!-- MOCK INTERVIEW SECTION -->
+<section id="mock" class="container">
+    <h2>Mock Interview Practice</h2>
+    <p>Test yourself by answering the following questions.</p>
+
+    <div class="card mock-card">
+        <h3 id="mockQuestion">Tell me about yourself.</h3>
+        <button onclick="nextQuestion()">Next Question</button>
+    </div>
+</section>
+
+
+<!-- RESOURCES SECTION -->
+<section id="resources" class="container">
+    <h2>Useful Learning Resources</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>GeeksforGeeks</h3>
+            <p>Learn programming, data structures and algorithms.</p>
+            <a href="https://www.geeksforgeeks.org/" target="_blank">Visit Website</a>
+        </div>
+
+        <div class="card">
+            <h3>LeetCode</h3>
+            <p>Practice coding problems and prepare for interviews.</p>
+            <a href="https://leetcode.com/" target="_blank">Visit Website</a>
+        </div>
+
+        <div class="card">
+            <h3>W3Schools</h3>
+            <p>Learn HTML, CSS, JavaScript and web development.</p>
+            <a href="https://www.w3schools.com/" target="_blank">Visit Website</a>
+        </div>
+
+        <div class="card">
+            <h3>HackerRank</h3>
+            <p>Improve your programming and problem-solving skills.</p>
+            <a href="https://www.hackerrank.com/" target="_blank">Visit Website</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="container">
+    <h2>Contact Us</h2>
+
+    <div class="card">
+        <form onsubmit="submitForm(event)">
+
+            <label>Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label>Your Message</label>
+            <textarea id="message" placeholder="Write your message" required></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p id="formMessage"></p>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 TechPrep | Technical Interview Preparation Platform</p>
+    <p>Learn • Practice • Prepare • Succeed</p>
+</footer>
+
+</body>
+</html>
